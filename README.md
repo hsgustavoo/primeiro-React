@@ -1,12 +1,12 @@
-# React + Vite
+# Primeiro Projeto em React (Prototipação de Componentes)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Visualização ao vivo (GitHub Pages):** [https://hsgustavoo.github.io/primeiro-React/](https://hsgustavoo.github.io/primeiro-React/)
 
-Currently, two official plugins are available:
+## Contexto do Projeto
+Laboratório acadêmico em **ADS (UNILAVRAS)** para compreender componentização, passagem de propriedades (`props`) e gestão de estado (`useState`) no ecossistema React + Vite — base importante para dialogar com squads de front-end como Product Owner.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Meu Papel no Projeto
+- **Concepção e validação:** estruturado durante a graduação com colegas e apoio de IA para testar interatividade de componentes e build de produção.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## O que foi testado e ajustado
+- Configurado `vite.config.js` com `base: './'` e build de produção validado (`npm run build` sem erros) publicado diretamente em `docs/` para visualização no GitHub Pages.
